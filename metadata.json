@@ -1,0 +1,6 @@
+{
+  "name": "Animax Latinoamérica — Beta PC y Android",
+  "description": "Descarga Animax Latinoamérica en fase beta para PC y Android. Explora el proyecto, reporta bugs y apoya a la comunidad.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
